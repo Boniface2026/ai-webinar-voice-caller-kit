@@ -1,0 +1,12 @@
+# Copy to .dev.vars for local `wrangler dev`. Never commit real values.
+# Production values belong in `wrangler secret put`, not in git.
+
+OPENAI_API_KEY=YOUR_OPENAI_API_KEY
+TWILIO_ACCOUNT_SID=YOUR_TWILIO_ACCOUNT_SID
+TWILIO_AUTH_TOKEN=YOUR_TWILIO_AUTH_TOKEN
+TWILIO_VOICE_FROM=+15555550100
+TWILIO_MESSAGING_SERVICE_SID=
+ADMIN_TOKEN=replace-with-a-long-random-dashboard-password
+REGISTRATION_WEBHOOK_SECRET=replace-with-a-long-random-webhook-secret
+TEST_PHONE_NUMBER=+15555550100
+ZOOM_WEBHOOK_SECRET_TOKEN=

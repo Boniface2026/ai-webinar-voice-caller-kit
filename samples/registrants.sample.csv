@@ -1,0 +1,2 @@
+first_name,last_name,email,phone,voice_consent,session_id,show_start_iso,join_url
+Alex,Example,alex@example.com,+15555550100,true,evening,2026-12-30T01:00:00.000Z,https://example.com/YOUR_WEBINAR_JOIN_LINK
