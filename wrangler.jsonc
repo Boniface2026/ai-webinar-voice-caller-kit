@@ -1,0 +1,37 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-webinar-voice-caller",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-23",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ai-webinar-voice-caller-db",
+      "database_id": "00000000-0000-4000-8000-000000000000"
+    }
+  ],
+  "triggers": {
+    "crons": ["* * * * *"]
+  },
+  "vars": {
+    "VOICE_CALLER_LIVE": "false",
+    "AUTO_CALLS_ENABLED": "false",
+    "AUTO_CALLS_TEST_MODE": "true",
+    "GO_LIVE": "false",
+    "MIN_TWILIO_BALANCE_USD": "10",
+    "OPENAI_REALTIME_MODEL": "gpt-realtime-2.1-mini",
+    "OPENAI_VOICE": "marin",
+    "PUBLIC_BASE_URL": "",
+    "QUIET_HOURS_START": "09:00",
+    "QUIET_HOURS_END": "20:30",
+    "ESTIMATED_AI_USD_PER_MINUTE": "0.06",
+    "ESTIMATED_TWILIO_USD_PER_MINUTE": "0.014"
+  }
+}

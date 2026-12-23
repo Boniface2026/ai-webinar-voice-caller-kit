@@ -1,0 +1,21 @@
+{
+  "businessName": "YOUR_BUSINESS_NAME",
+  "hostName": "YOUR_HOST_NAME",
+  "assistantName": "Alex",
+  "webinarName": "YOUR_WEBINAR_NAME",
+  "timezone": "America/New_York",
+  "joinUrl": "https://example.com/YOUR_WEBINAR_JOIN_LINK",
+  "registrationUrl": "https://example.com/YOUR_REGISTRATION_PAGE",
+  "vipUrl": "",
+  "bookingUrl": "",
+  "welcomeCallEnabled": true,
+  "sessions": [
+    {
+      "id": "evening",
+      "label": "8:00 PM",
+      "recurrence": "daily",
+      "hour": 20,
+      "minute": 0
+    }
+  ]
+}
