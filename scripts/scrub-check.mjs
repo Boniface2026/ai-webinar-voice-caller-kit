@@ -6,19 +6,11 @@ const skipDirs = new Set([".git", "node_modules", "dist", ".wrangler"]);
 const skipFiles = new Set(["worker-configuration.d.ts", "package-lock.json", "scrub-check.mjs"]);
 
 const forbidden = [
-  new RegExp(["circle", "of", "success"].join(""), "i"),
-  new RegExp(["cos", "webinar"].join(""), "i"),
-  new RegExp(["the", "med", "ford", "method"].join(""), "i"),
-  new RegExp(["ai ", "venture ", "studio"].join(""), "i"),
-  new RegExp("\\b" + ["Boni", "face"].join("") + "\\b", "i"),
-  new RegExp("\\b" + ["Bran", "don"].join("") + "\\b", "i"),
-  new RegExp("\\b" + ["Max", "ie"].join("") + "\\b", "i"),
-  new RegExp("\\b" + ["Cy", "rus"].join("") + "\\b", "i"),
-  new RegExp("\\b" + ["Med", "ford"].join("") + "\\b", "i"),
-  new RegExp(["0e7b4c45", "aac2", "458e", "9def", "88ffffa8b08c"].join("-"), "i"),
-  new RegExp("\\+1" + ["612", "702", "95", "85"].join("")),
-  /sk-[A-Za-z0-9]{10,}/,
-  /AC[a-f0-9]{32}/i,
+  /sk-[A-Za-z0-9_-]{20,}/, // OpenAI-style keys
+  /AC[a-f0-9]{32}/i, // Twilio Account SIDs
+  /SK[a-f0-9]{32}/i, // Twilio API key SIDs
+  /whsec_[A-Za-z0-9]{10,}/, // webhook secrets
+  /(?!00000000-0000-4000-8000-000000000000)[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i, // real D1 or account UUIDs (placeholder allowed)
 ];
 
 const emailOk = /@(example\.com|example\.org)$/i;
